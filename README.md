@@ -50,8 +50,8 @@ More info [here](http://www.frida.re/).
 
 * [iddoeldor/frida-snippets](https://github.com/iddoeldor/frida-snippets) ⭐ 2,538 | 🐛 5 | 🌐 JavaScript | 📅 2024-11-29 - another useful frida snippets repository
 * [0xdea/frida-scripts](https://github.com/0xdea/frida-scripts) ⭐ 1,693 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-16 - instrumentation scripts to facilitate reverse engineering of android and iOS Apps.
-* [r2frida](https://github.com/nowsecure/r2frida) ⭐ 1,458 | 🐛 37 | 🌐 TypeScript | 📅 2026-11-26 - static and dynamic analysis synergy
-* [frida-cycript](https://github.com/nowsecure/frida-cycript) ⭐ 399 | 🐛 13 | 🌐 C | 📅 2023-03-04 - Fork of cycript with new runtime called [Mjølner](https://github.com/nowsecure/mjolner) ⭐ 24 | 🐛 2 | 🌐 JavaScript | 📅 2021-07-07 powered by Frida.
+* [r2frida](https://github.com/nowsecure/r2frida) ⭐ 1,459 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-28 - static and dynamic analysis synergy
+* [frida-cycript](https://github.com/nowsecure/frida-cycript) ⭐ 398 | 🐛 13 | 🌐 C | 📅 2023-03-04 - Fork of cycript with new runtime called [Mjølner](https://github.com/nowsecure/mjolner) ⭐ 24 | 🐛 2 | 🌐 JavaScript | 📅 2021-07-07 powered by Frida.
 * [Arida](https://github.com/lateautumn4lin/arida) ⭐ 247 | 🐛 3 | 🌐 Python | 📅 2020-11-02 - A Frida-RPC tool based on FastAPI, Help users quickly realize interface exposure.
 * [as0ler/frida-scripts](https://github.com/as0ler/frida-scripts) ⭐ 244 | 🐛 0 | 🌐 JavaScript | 📅 2021-12-21 - Repository including some useful frida script for iOS Reversing
 * [XposedFridaBridge](https://github.com/monkeylord/XposedFridaBridge) ⭐ 213 | 🐛 3 | 🌐 JavaScript | 📅 2021-09-24 - A frida script implement XposedBridge & load xposed modules, without installing xposed framwork.
@@ -97,11 +97,11 @@ More info [here](http://www.frida.re/).
 * [Appmon](https://github.com/dpnishant/appmon) ⚠️ Archived - Runtime Security Testing Framework for iOS, Mac OS X and Android Apps
 * [bagbak](https://github.com/ChiChou/bagbak) ⭐ 1,511 | 🐛 6 | 🌐 TypeScript | 📅 2026-09-29 - Decrypt apps from AppStore on jailbroken devices. Supports decrypting app extensions.
 * [House](https://github.com/nccgroup/house) ⭐ 1,470 | 🐛 16 | 🌐 JavaScript | 📅 2021-06-03 - A runtime mobile application analysis toolkit with a Web GUI, powered by Frida
-* [r2frida](https://github.com/nowsecure/r2frida) ⭐ 1,458 | 🐛 37 | 🌐 TypeScript | 📅 2026-11-26 [memory search](https://www.nowsecure.com/blog/2017/03/14/spearing-data-mobile-memory-building-better-r2frida-memory-search/)
+* [r2frida](https://github.com/nowsecure/r2frida) ⭐ 1,459 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-28 [memory search](https://www.nowsecure.com/blog/2017/03/14/spearing-data-mobile-memory-building-better-r2frida-memory-search/)
 * [Dwarf](https://github.com/igio90/Dwarf) ⭐ 1,323 | 🐛 5 | 🌐 Python | 📅 2024-05-16 - A debugger built on top of PyQt5 and frida
-* [Dexcalibur](https://github.com/FrenchYeti/dexcalibur) ⭐ 1,195 | 🐛 38 | 🌐 TypeScript | 📅 2026-10-02 - A dynamic binary instrumentation tool designed for Android apps and powered by Frida
+* [Dexcalibur](https://github.com/FrenchYeti/dexcalibur) ⭐ 1,194 | 🐛 38 | 🌐 TypeScript | 📅 2026-10-02 - A dynamic binary instrumentation tool designed for Android apps and powered by Frida
 * [google/ssl\_logger](https://github.com/google/ssl_logger) ⚠️ Archived - Decrypts and logs a process's SSL traffic.
-* [Fridump](https://github.com/Nightbringer21/fridump) ⭐ 864 | 🐛 27 | 🌐 Python | 📅 2024-08-07 - A universal memory dumper using Frida
+* [Fridump](https://github.com/Nightbringer21/fridump) ⭐ 863 | 🐛 27 | 🌐 Python | 📅 2024-08-07 - A universal memory dumper using Frida
 * [CryptoShark](https://github.com/frida/cryptoshark) ⚠️ Archived - Self-optimizing cross-platform code tracer based on dynamic recompilation
 * [friTap](https://github.com/fkie-cad/friTap) ⭐ 578 | 🐛 5 | 🌐 Python | 📅 2026-11-26 - Decrypts and logs a process's SSL/TLS traffic on all major platforms. Beside this it intercepts the generation of encryption keys used by SSL/TLS and logs them as a SSLKEYLOGFILE.
 * [google/tcp\_killer](https://github.com/google/tcp_killer) ⚠️ Archived - Shuts down a TCP connection based using output from a `netstat` cmd.
@@ -172,8 +172,8 @@ More info on the [guidelines](https://github.com/dweinstein/awesome-frida/blob/m
 
 ## Credits
 
-* This awesome list was originally based on [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow) ⭐ 17,534 | 🐛 34 | 📅 2026-02-08
+* This awesome list was originally based on [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow) ⭐ 17,533 | 🐛 34 | 📅 2026-02-08
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

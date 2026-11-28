@@ -401,11 +401,11 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T08:51:44Z",
-            "open_issues": 37,
+            "last_commit": "2026-11-28T02:55:53Z",
+            "open_issues": 44,
             "owner": "nowsecure",
             "repo": "r2frida",
-            "stars": 1458,
+            "stars": 1459,
             "topics": [
               "android-security",
               "dynamic-analysis",
@@ -433,7 +433,7 @@
             "open_issues": 13,
             "owner": "nowsecure",
             "repo": "frida-cycript",
-            "stars": 399,
+            "stars": 398,
             "topics": [
               "cylang",
               "dsl",
@@ -953,11 +953,11 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T08:51:44Z",
-            "open_issues": 37,
+            "last_commit": "2026-11-28T02:55:53Z",
+            "open_issues": 44,
             "owner": "nowsecure",
             "repo": "r2frida",
-            "stars": 1458,
+            "stars": 1459,
             "topics": [
               "android-security",
               "dynamic-analysis",
@@ -1018,7 +1018,7 @@
             "open_issues": 38,
             "owner": "reversenseorg",
             "repo": "dexcalibur",
-            "stars": 1195,
+            "stars": 1194,
             "topics": [
               "analysis",
               "android",
@@ -1080,7 +1080,7 @@
             "open_issues": 27,
             "owner": "Nightbringer21",
             "repo": "fridump",
-            "stars": 864,
+            "stars": 863,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:49.332Z"
@@ -1338,7 +1338,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:44:27.714Z",
+    "last_updated": "2026-11-28T22:14:38.248Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Frida - A curated list of Frida resources http://www.frida.re/ (https://github.com/frida/frida)",
