@@ -377,7 +377,7 @@
             "open_issues": 2,
             "owner": "0xdea",
             "repo": "frida-scripts",
-            "stars": 1693,
+            "stars": 1694,
             "topics": [
               "android",
               "frida",
@@ -401,8 +401,8 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:55:53Z",
-            "open_issues": 44,
+            "last_commit": "2026-11-29T19:33:58Z",
+            "open_issues": 37,
             "owner": "nowsecure",
             "repo": "r2frida",
             "stars": 1459,
@@ -780,7 +780,7 @@
             "open_issues": 58,
             "owner": "sensepost",
             "repo": "objection",
-            "stars": 9541,
+            "stars": 9543,
             "topics": [
               "android",
               "framework",
@@ -953,8 +953,8 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:55:53Z",
-            "open_issues": 44,
+            "last_commit": "2026-11-29T19:33:58Z",
+            "open_issues": 37,
             "owner": "nowsecure",
             "repo": "r2frida",
             "stars": 1459,
@@ -1338,7 +1338,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:14:38.248Z",
+    "last_updated": "2026-11-29T22:16:07.575Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Frida - A curated list of Frida resources http://www.frida.re/ (https://github.com/frida/frida)",
@@ -1350,7 +1350,7 @@
       "open_issues": 2,
       "owner": "dweinstein",
       "repo": "awesome-frida",
-      "stars": 3571,
+      "stars": 3572,
       "topics": [
         "android",
         "awesome",
