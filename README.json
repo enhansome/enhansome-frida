@@ -341,7 +341,7 @@
             "open_issues": 5,
             "owner": "iddoeldor",
             "repo": "frida-snippets",
-            "stars": 2538,
+            "stars": 2539,
             "topics": [
               "aarch64",
               "android",
@@ -401,7 +401,7 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T19:33:58Z",
+            "last_commit": "2026-11-30T08:54:09Z",
             "open_issues": 37,
             "owner": "nowsecure",
             "repo": "r2frida",
@@ -780,7 +780,7 @@
             "open_issues": 58,
             "owner": "sensepost",
             "repo": "objection",
-            "stars": 9543,
+            "stars": 9545,
             "topics": [
               "android",
               "framework",
@@ -858,7 +858,7 @@
             "open_issues": 5,
             "owner": "chaitin",
             "repo": "passionfruit",
-            "stars": 1671,
+            "stars": 1672,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:49.332Z"
@@ -879,7 +879,7 @@
             "open_issues": 38,
             "owner": "dpnishant",
             "repo": "appmon",
-            "stars": 1634,
+            "stars": 1633,
             "topics": [
               "android",
               "appmon",
@@ -953,7 +953,7 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T19:33:58Z",
+            "last_commit": "2026-11-30T08:54:09Z",
             "open_issues": 37,
             "owner": "nowsecure",
             "repo": "r2frida",
@@ -1018,7 +1018,7 @@
             "open_issues": 38,
             "owner": "reversenseorg",
             "repo": "dexcalibur",
-            "stars": 1194,
+            "stars": 1195,
             "topics": [
               "analysis",
               "android",
@@ -1338,7 +1338,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:16:07.575Z",
+    "last_updated": "2026-12-01T06:08:13.842Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Frida - A curated list of Frida resources http://www.frida.re/ (https://github.com/frida/frida)",
@@ -1350,7 +1350,7 @@
       "open_issues": 2,
       "owner": "dweinstein",
       "repo": "awesome-frida",
-      "stars": 3572,
+      "stars": 3573,
       "topics": [
         "android",
         "awesome",
