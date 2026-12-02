@@ -401,11 +401,11 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:54:09Z",
-            "open_issues": 37,
+            "last_commit": "2026-12-02T09:53:27Z",
+            "open_issues": 39,
             "owner": "nowsecure",
             "repo": "r2frida",
-            "stars": 1459,
+            "stars": 1460,
             "topics": [
               "android-security",
               "dynamic-analysis",
@@ -780,7 +780,7 @@
             "open_issues": 58,
             "owner": "sensepost",
             "repo": "objection",
-            "stars": 9545,
+            "stars": 9544,
             "topics": [
               "android",
               "framework",
@@ -810,7 +810,7 @@
             "open_issues": 12,
             "owner": "m0bilesecurity",
             "repo": "RMS-Runtime-Mobile-Security",
-            "stars": 3154,
+            "stars": 3156,
             "topics": [
               "android-security",
               "frida",
@@ -910,7 +910,7 @@
             "open_issues": 6,
             "owner": "ChiChou",
             "repo": "bagbak",
-            "stars": 1511,
+            "stars": 1510,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:49.332Z"
@@ -953,11 +953,11 @@
             "id": 35610263,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:54:09Z",
-            "open_issues": 37,
+            "last_commit": "2026-12-02T09:53:27Z",
+            "open_issues": 39,
             "owner": "nowsecure",
             "repo": "r2frida",
-            "stars": 1459,
+            "stars": 1460,
             "topics": [
               "android-security",
               "dynamic-analysis",
@@ -985,7 +985,7 @@
             "open_issues": 5,
             "owner": "iGio90",
             "repo": "Dwarf",
-            "stars": 1323,
+            "stars": 1324,
             "topics": [
               "android",
               "capstone-engine",
@@ -1018,7 +1018,7 @@
             "open_issues": 38,
             "owner": "reversenseorg",
             "repo": "dexcalibur",
-            "stars": 1195,
+            "stars": 1196,
             "topics": [
               "analysis",
               "android",
@@ -1118,7 +1118,7 @@
             "id": 411940494,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-26T09:55:07Z",
+            "last_commit": "2026-12-01T23:00:57Z",
             "open_issues": 5,
             "owner": "fkie-cad",
             "repo": "friTap",
@@ -1338,7 +1338,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:08:13.842Z",
+    "last_updated": "2026-12-02T13:16:32.021Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Frida - A curated list of Frida resources http://www.frida.re/ (https://github.com/frida/frida)",
@@ -1347,10 +1347,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-18T00:28:23Z",
-      "open_issues": 2,
+      "open_issues": 3,
       "owner": "dweinstein",
       "repo": "awesome-frida",
-      "stars": 3573,
+      "stars": 3572,
       "topics": [
         "android",
         "awesome",
